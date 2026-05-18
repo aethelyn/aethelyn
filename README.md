@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/aethelyn">
-    <img src="https://cardivo.vercel.app/api?name=Arasea&description=Hello,%20Im%20Arasea%20and%20i%20love%20playing%20Game%20And%20Listening%20Music&image=https://cdn.arasea.is-a.dev/assets/lyn/profiles.jpg?cb=20200606024545&usqp=CAU&usqp=CAU&backgroundColor=%23ecf0f1&site=arasea.my.id&instagram=yuu135_&github=aethelyn&pattern=leaf&colorPattern=%23eaeaea" />
+    <img src="https://cardivo.vercel.app/api?name=Arasea&description=Hello,%20Im%20Arasea%20and%20i%20love%20playing%20Game%20And%20Listening%20Music&image=https://cdn.arasea.is-a.dev/assets/lyn/profiles.jpg&backgroundColor=%23121212&fontColor=%23ffffff&site=arasea.my.id&github=aethelyn" />
   </a>
 </p>
 
